@@ -1,0 +1,1 @@
+If you want me to add a chunk of RenPy' code to the game code itself, you put .txt files with the code in the file there in that branch.
